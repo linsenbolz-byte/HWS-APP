@@ -1,0 +1,21 @@
+
+{
+  "expo": {
+    "name": "HALS ÜBER KOPF",
+    "slug": "hals-ueber-kopf",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "halsueberkopf",
+    "plugins": [
+      "expo-router"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "at.halsueberkopf.app"
+    },
+    "android": {
+      "package": "at.halsueberkopf.app"
+    }
+  }
+}
